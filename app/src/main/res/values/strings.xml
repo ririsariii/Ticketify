@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Ticketify</string>
+    <string-array name="transportasi_array">
+        <item>Kapal</item>
+        <item>Pesawat</item>
+        <item>Kereta</item>
+    </string-array>
+    <string-array name="kategori_array">
+        <item>Eksekutif</item>
+        <item>Bisnis</item>
+        <item>Ekonomi</item>
+    </string-array>
+    <string-array name="tempat_array">
+        <item>Jakarta</item>
+        <item>Semarang</item>
+        <item>Surabaya</item>
+        <item>Bali</item>
+    </string-array>
+</resources>
