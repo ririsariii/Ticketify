@@ -172,8 +172,11 @@ SQLite supports standard SQL syntax, transaction handling, and prepared statemen
 # 👩‍💻 Developer
 
 **Yuliani Purwitasari**  
+
 **Kanaya Deva Cahyarani**
+
 **Keysha Naila Chadijah**
+
 **Syilvana Efendi**
 
 
